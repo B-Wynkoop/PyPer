@@ -1,3 +1,3 @@
-# 🐍 PyPer | Python Persistence Scan
+# 🐍 PyPer | Python Persistence
 
 In Progress - Ongoing Project
